@@ -1,0 +1,26 @@
+{
+  "welcome_channel": 1411067487549653114,
+  "boost_channel": 1411069681992990863,
+  "welcome_embed": {
+    "title": "Welcome",
+    "description": "Hey {mention}! Welcome to our amazing community.\n\nEnjoy our community /pyz, I hope you have fun here and I wish you the best, thanks for joining!",
+    "color": "000000",
+    "thumbnail": true,
+    "image": "https://cdn.discordapp.com/attachments/1411067487549653114/1411080303157710968/IMG_1147.jpg?ex=68b35a70&is=68b208f0&hm=3e424e704f8919cb6457c4fbc0c3084e3ef458df0548b55b13a64bb479f0efdc&"
+  },
+  "goodbye_embed": {
+    "title": "our member just left",
+    "description": "**{mention}** just left our community.\n\nBye our friend, we hope you had fun and thanks for being a part of this community. Have a great life!",
+    "color": "000000",
+    "thumbnail": true,
+    "image": "https://cdn.discordapp.com/attachments/1411067487549653114/1411077823908675724/IMG_1146.jpg?ex=68b35821&is=68b206a1&hm=df9ccc538a97eb7cbedea8000791c786428a5dee0c611e4f960d95b99e7447d0&"
+  },
+  "boost_embed": {
+    "title": "a member just boosted our community",
+    "description": "{mention} Thanks for boosting our community, you'll get a custom role of your choice and and a special badge",
+    "color": "000000",
+    "thumbnail": true,
+    "image": "https://cdn.discordapp.com/attachments/1411067487549653114/1411080303157710968/IMG_1147.jpg?ex=68b35a70&is=68b208f0&hm=3e424e704f8919cb6457c4fbc0c3084e3ef458df0548b55b13a64bb479f0efdc&"
+  },
+  "self_roles": {}
+}
